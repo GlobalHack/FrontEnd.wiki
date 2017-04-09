@@ -45,7 +45,16 @@ Projected Release Date: April 15
 Spec: A user can, do everything in V.1.1 plus...  
 1. The database is now secured with best practice measures  
 2. On the account management dashboard an admin
- * may add or remove custom questions from the intake form
+ * may set sharing preferences with other accounts
+3. Implement open source data sharing system
+4. Detect when a consumer answering an intake has recently done another intake intake has been previously been done before for a
+
+### V.1.3
+Projected Release Date: May
+
+Spec: A user can, do everything in V.1.2 plus...  
+1. The database is now secured with best practice measures  
+2. On the account management dashboard an admin
  * may set sharing preferences with other accounts that include:
    * share all data,
    * share all data except DV and Youth data,
@@ -53,6 +62,19 @@ Spec: A user can, do everything in V.1.1 plus...
    * electronic referrals only,
    * do not share data (default)
 
+### V.1.4
+Projected Release Date: June
+Spec: A user can, do everything in V.1.3 plus...  
+1. The database is now secured with best practice measures  
+2. On the account management dashboard an admin
+ * may set custom sharing preferences
+ * may add or remove custom questions from the intake form
+
+### V.1.5
+Projected Release Date: July
+Spec: A user can, do everything in V.1.4 plus...  
+1. The database is now secured with best practice measures  
+2. The database is now HIPAA compliant
 
 Notes:  
 1. At this time, the only sharing preferences are to check the box to allow electronic referrals between Cemaritan accounts.  
